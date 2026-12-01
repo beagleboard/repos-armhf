@@ -233,7 +233,7 @@ Description: BeagleBoard.org 6.6-ti-rt for am57xx
 Package: bbb.io-kernel-omap2plus
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-image-7.4.0-rc4-omap2plus-r1
+Pre-Depends: linux-image-7.4.0-rc5-omap2plus-r1
 Depends: ${misc:Depends}
 Description: BeagleBoard.org Mainline
  This metapackage will install Mainline in Debian.
@@ -241,31 +241,10 @@ Description: BeagleBoard.org Mainline
 Package: bbb.io-kernel-multiv7
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-image-7.4.0-rc4-multiv7-r1
+Pre-Depends: linux-image-7.4.0-rc5-multiv7-r1
 Depends: ${misc:Depends}
 Description: BeagleBoard.org Mainline
  This metapackage will install Mainline in Debian.
-
-Package: bbb.io-kernel-5.15-bone
-Section: metapackages
-Architecture: armhf
-Pre-Depends: linux-image-5.15.216-bone52
-Depends: ${misc:Depends}
-Recommends: libpruio-modules-5.15.216-bone52
- , rtw88-modprobe-conf
- , rtw88-modules-5.15.216-bone52
-Description: BeagleBoard.org 5.15-bone for am335x (meta-package)
- This package depends on the latest Linux 5.15-bone kernel and modules
- for use on 32-bit am335x ARMv7 machines.
-
-Package: bbb.io-headers-5.15-bone
-Section: metapackages
-Architecture: armhf
-Pre-Depends: linux-headers-5.15.216-bone52
-Depends: ${misc:Depends}
-Description: Header files for BeagleBoard.org 5.15-bone am335x (meta-package)
- This package depends on the architecture-specific header files for the
- latest Linux 5.15-bone kernel am335x.
 
 Package: bbb.io-kernel-6.1-bone
 Section: metapackages
@@ -309,27 +288,6 @@ Description: Header files for BeagleBoard.org 6.6-bone am335x (meta-package)
  This package depends on the architecture-specific header files for the
  latest Linux 6.6-bone kernel am335x.
 
-Package: bbb.io-kernel-5.15-bone-rt
-Section: metapackages
-Architecture: armhf
-Pre-Depends: linux-image-5.15.216-bone-rt-r52
-Depends: ${misc:Depends}
-Recommends: libpruio-modules-5.15.216-bone-rt-r52
- , rtw88-modprobe-conf
- , rtw88-modules-5.15.216-bone-rt-r52
-Description: BeagleBoard.org 5.15-bone-rt for am335x (meta-package)
- This package depends on the latest Linux 5.15-bone-rt kernel and modules
- for use on 32-bit am335x ARMv7 machines.
-
-Package: bbb.io-headers-5.15-bone-rt
-Section: metapackages
-Architecture: armhf
-Pre-Depends: linux-headers-5.15.216-bone-rt-r52
-Depends: ${misc:Depends}
-Description: Header files for BeagleBoard.org 5.15-bone-rt am335x (meta-package)
- This package depends on the architecture-specific header files for the
- latest Linux 5.15-bone-rt kernel am335x.
-
 Package: bbb.io-kernel-6.1-bone-rt
 Section: metapackages
 Architecture: armhf
@@ -372,17 +330,6 @@ Description: Header files for BeagleBoard.org 6.6-bone-rt am335x (meta-package)
  This package depends on the architecture-specific header files for the
  latest Linux 6.6-bone-rt kernel am335x.
 
-Package: bbb.io-kernel-5.15-armv7
-Section: metapackages
-Architecture: armhf
-Pre-Depends: linux-image-5.15.189-armv7-x44
-Depends: ${misc:Depends}
-Recommends:
- rtw88-modprobe-conf
- , rtw88-modules-5.15.189-armv7-x44
-Description: BeagleBoard.org 5.15-armv7 for armv7
- This metapackage will install linux-image-5.15-armv7 for armv7 in Debian.
-
 Package: bbb.io-kernel-6.1-armv7
 Section: metapackages
 Architecture: armhf
@@ -405,17 +352,6 @@ Recommends:
 Description: BeagleBoard.org 6.6-armv7 for armv7
  This metapackage will install linux-image-6.6-armv7 for armv7 in Debian.
 
-Package: bbb.io-kernel-5.15-armv7-rt
-Section: metapackages
-Architecture: armhf
-Pre-Depends: linux-image-5.15.189-armv7-rt-x44
-Depends: ${misc:Depends}
-Recommends:
- rtw88-modprobe-conf
- , rtw88-modules-5.15.189-armv7-rt-x44
-Description: BeagleBoard.org 5.15-armv7-rt for armv7
- This metapackage will install linux-image-5.15-armv7-rt for armv7 in Debian.
-
 Package: bbb.io-kernel-6.1-armv7-rt
 Section: metapackages
 Architecture: armhf
@@ -437,17 +373,6 @@ Recommends:
  , rtw88-modules-6.6.114-armv7-rt-x33
 Description: BeagleBoard.org 6.6-armv7-rt for armv7
  This metapackage will install linux-image-6.6-armv7-rt for armv7 in Debian.
-
-Package: bbb.io-kernel-5.15-armv7-lpae
-Section: metapackages
-Architecture: armhf
-Pre-Depends: linux-image-5.15.189-armv7-lpae-x44
-Depends: ${misc:Depends}
-Recommends:
- rtw88-modprobe-conf
- , rtw88-modules-5.15.189-armv7-lpae-x44
-Description: BeagleBoard.org 5.15-armv7-lpae for armv7-lpae
- This metapackage will install linux-image-5.15-armv7-lpae for armv7-lpae in Debian.
 
 Package: bbb.io-kernel-6.1-armv7-lpae
 Section: metapackages
@@ -485,11 +410,11 @@ Description: BeagleBoard.org 6.12-armv7-lpae for armv7-lpae
 Package: bbb.io-kernel-6.12-bone
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-image-6.12.116-bone75
+Pre-Depends: linux-image-6.12.119-bone76
 Depends: ${misc:Depends}
-Recommends: libpruio-modules-6.12.116-bone75
+Recommends: libpruio-modules-6.12.119-bone76
  , rtw88-modprobe-conf
- , rtw88-modules-6.12.116-bone75
+ , rtw88-modules-6.12.119-bone76
 Description: BeagleBoard.org 6.12-bone for am335x (meta-package)
  This package depends on the latest Linux 6.12-bone kernel and modules
  for use on 32-bit am335x ARMv7 machines.
@@ -497,7 +422,7 @@ Description: BeagleBoard.org 6.12-bone for am335x (meta-package)
 Package: bbb.io-headers-6.12-bone
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-headers-6.12.116-bone75
+Pre-Depends: linux-headers-6.12.119-bone76
 Depends: ${misc:Depends}
 Description: Header files for BeagleBoard.org 6.12-bone am335x (meta-package)
  This package depends on the architecture-specific header files for the
@@ -506,11 +431,11 @@ Description: Header files for BeagleBoard.org 6.12-bone am335x (meta-package)
 Package: bbb.io-kernel-6.12-bone-rt
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-image-6.12.116-bone-rt-r75
+Pre-Depends: linux-image-6.12.119-bone-rt-r76
 Depends: ${misc:Depends}
-Recommends: libpruio-modules-6.12.116-bone-rt-r75
+Recommends: libpruio-modules-6.12.119-bone-rt-r76
  , rtw88-modprobe-conf
- , rtw88-modules-6.12.116-bone-rt-r75
+ , rtw88-modules-6.12.119-bone-rt-r76
 Description: BeagleBoard.org 6.12-bone-rt for am335x (meta-package)
  This package depends on the latest Linux 6.12-bone-rt kernel and modules
  for use on 32-bit am335x ARMv7 machines.
@@ -518,7 +443,7 @@ Description: BeagleBoard.org 6.12-bone-rt for am335x (meta-package)
 Package: bbb.io-headers-6.12-bone-rt
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-headers-6.12.116-bone-rt-r75
+Pre-Depends: linux-headers-6.12.119-bone-rt-r76
 Depends: ${misc:Depends}
 Description: Header files for BeagleBoard.org 6.12-bone-rt am335x (meta-package)
  This package depends on the architecture-specific header files for the
@@ -527,11 +452,11 @@ Description: Header files for BeagleBoard.org 6.12-bone-rt am335x (meta-package)
 Package: bbb.io-kernel-6.18-bone
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-image-6.18.64-bone64
+Pre-Depends: linux-image-6.18.66-bone65
 Depends: ${misc:Depends}
-Recommends: libpruio-modules-6.18.64-bone64
+Recommends: libpruio-modules-6.18.66-bone65
  , rtw88-modprobe-conf
- , rtw88-modules-6.18.64-bone64
+ , rtw88-modules-6.18.66-bone65
 Description: BeagleBoard.org 6.18-bone for am335x (meta-package)
  This package depends on the latest Linux 6.18-bone kernel and modules
  for use on 32-bit am335x ARMv7 machines.
@@ -539,30 +464,11 @@ Description: BeagleBoard.org 6.18-bone for am335x (meta-package)
 Package: bbb.io-headers-6.18-bone
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-headers-6.18.64-bone64
+Pre-Depends: linux-headers-6.18.66-bone65
 Depends: ${misc:Depends}
 Description: Header files for BeagleBoard.org 6.18-bone am335x (meta-package)
  This package depends on the architecture-specific header files for the
  latest Linux 6.18-bone kernel am335x.
-
-Package: bbb.io-kernel-7.0-bone
-Section: metapackages
-Architecture: armhf
-Pre-Depends: linux-image-7.0.14-bone22
-Depends: ${misc:Depends}
-Recommends: libpruio-modules-7.0.14-bone22
-Description: BeagleBoard.org 7.0-bone for am335x (meta-package)
- This package depends on the latest Linux 7.0-bone kernel and modules
- for use on 32-bit am335x ARMv7 machines.
-
-Package: bbb.io-headers-7.0-bone
-Section: metapackages
-Architecture: armhf
-Pre-Depends: linux-headers-7.0.14-bone22
-Depends: ${misc:Depends}
-Description: Header files for BeagleBoard.org 7.0-bone am335x (meta-package)
- This package depends on the architecture-specific header files for the
- latest Linux 7.0-bone kernel am335x.
 
 Package: bbb.io-kernel-7.1-bone
 Section: metapackages
@@ -605,9 +511,9 @@ Description: Header files for BeagleBoard.org 7.2-bone am335x (meta-package)
 Package: bbb.io-kernel-7.3-bone
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-image-7.3.5-bone12
+Pre-Depends: linux-image-7.3.7-bone13
 Depends: ${misc:Depends}
-Recommends: libpruio-modules-7.3.5-bone12
+Recommends: libpruio-modules-7.3.7-bone13
 Description: BeagleBoard.org 7.3-bone for am335x (meta-package)
  This package depends on the latest Linux 7.3-bone kernel and modules
  for use on 32-bit am335x ARMv7 machines.
@@ -615,7 +521,7 @@ Description: BeagleBoard.org 7.3-bone for am335x (meta-package)
 Package: bbb.io-headers-7.3-bone
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-headers-7.3.5-bone12
+Pre-Depends: linux-headers-7.3.7-bone13
 Depends: ${misc:Depends}
 Description: Header files for BeagleBoard.org 7.3-bone am335x (meta-package)
  This package depends on the architecture-specific header files for the
@@ -624,9 +530,9 @@ Description: Header files for BeagleBoard.org 7.3-bone am335x (meta-package)
 Package: bbb.io-kernel-7.4-bone
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-image-7.4.0-rc4-bone4
+Pre-Depends: linux-image-7.4.0-rc5-bone5
 Depends: ${misc:Depends}
-Recommends: libpruio-modules-7.4.0-rc4-bone4
+Recommends: libpruio-modules-7.4.0-rc5-bone5
 Description: BeagleBoard.org 7.4-bone for am335x (meta-package)
  This package depends on the latest Linux 7.4-bone kernel and modules
  for use on 32-bit am335x ARMv7 machines.
@@ -634,7 +540,7 @@ Description: BeagleBoard.org 7.4-bone for am335x (meta-package)
 Package: bbb.io-headers-7.4-bone
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-headers-7.4.0-rc4-bone4
+Pre-Depends: linux-headers-7.4.0-rc5-bone5
 Depends: ${misc:Depends}
 Description: Header files for BeagleBoard.org 7.4-bone am335x (meta-package)
  This package depends on the architecture-specific header files for the
