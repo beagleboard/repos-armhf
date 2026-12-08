@@ -19,10 +19,14 @@ setup_repo () {
 	echo "Description: Apt repository for debian.beagleboard.org" >> ${apache_dir}/${dist}/conf/distributions
 	echo "SignWith: ${key}" >> ${apache_dir}/${dist}/conf/distributions
 	echo "Log: ${apache_dir}/${dist}/log/${suite}.log" >> ${apache_dir}/${dist}/conf/distributions
+	echo "DebIndices: Packages Release . .gz .xz" >> ${apache_dir}/${dist}/conf/distributions
+	echo "UDebIndices: Packages . .gz .xz" >> ${apache_dir}/${dist}/conf/distributions
+	echo "DscIndices: Sources Release . .gz .xz" >> ${apache_dir}/${dist}/conf/distributions
 	echo "" >> ${apache_dir}/${dist}/conf/distributions
 
 	echo "verbose" > ${apache_dir}/${dist}/conf/options
 	echo "basedir ${apache_dir}/${dist}" >> ${apache_dir}/${dist}/conf/options
+	echo "waitforlock 10" >> ${apache_dir}/${dist}/conf/options
 	echo "ask-passphrase" >> ${apache_dir}/${dist}/conf/options
 
 	#53A22F89 key expires: 2015-07-02
