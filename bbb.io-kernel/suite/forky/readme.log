@@ -1,6 +1,5 @@
   * Kernel Updates
-  * linux-image-6.18.67-bone66
-  * linux-image-7.3.8-bone14
-  * linux-image-7.4.0-rc6-bone6
-  * linux-image-7.4.0-rc6-multiv7-r1
-  * linux-image-7.4.0-rc6-omap2plus-r1
+  * linux-image-6.1.193-bone58
+  * linux-image-6.1.193-bone-rt-r58
+  * linux-image-6.6.163-bone58
+  * linux-image-6.6.163-bone-rt-r58
