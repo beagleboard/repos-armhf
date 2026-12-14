@@ -2,7 +2,7 @@
 
 package_name="bbb.io-kernel"
 debian_pkg_name="${package_name}"
-package_version="1.20261208.0"
+package_version="1.20261214.0"
 package_source=""
 src_dir=""
 
@@ -17,7 +17,7 @@ debian_patch=""
 
 clear_changelog="enable"
 
-bookworm_version="~bookworm+20261208"
-trixie_version="~trixie+20261208"
-forky_version="~forky+20261208"
-noble_version="~noble+20261208"
+bookworm_version="~bookworm+20261214"
+trixie_version="~trixie+20261214"
+forky_version="~forky+20261214"
+noble_version="~noble+20261214"
