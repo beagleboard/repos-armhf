@@ -33,8 +33,6 @@ Depends: ${misc:Depends}
 Recommends:
  libpruio-modules-5.10.168-ti-r84
  , ti-sgx-ti335x-modules-5.10.168-ti-r84
- , rtw88-modprobe-conf
- , rtw88-modules-5.10.168-ti-r84
  , bb-u-boot-am335x-evm
 Description: BeagleBoard.org 5.10-ti for am335x
  This metapackage will install linux-image-5.10-ti for am335x in Debian.
@@ -47,8 +45,6 @@ Depends: ${misc:Depends}
 Recommends:
  libpruio-modules-5.10.168-ti-r84
  , ti-sgx-jacinto6evm-modules-5.10.168-ti-r84
- , rtw88-modprobe-conf
- , rtw88-modules-5.10.168-ti-r84
  , bb-u-boot-am57xx-evm
 Description: BeagleBoard.org 5.10-ti for am57xx
  This metapackage will install linux-image-5.10-ti for am57xx in Debian.
@@ -70,8 +66,6 @@ Depends: ${misc:Depends}
 Recommends:
  libpruio-modules-5.10.168-ti-rt-r84
  , ti-sgx-ti335x-modules-5.10.168-ti-rt-r84
- , rtw88-modprobe-conf
- , rtw88-modules-5.10.168-ti-rt-r84
  , bb-u-boot-am335x-evm
 Description: BeagleBoard.org 5.10-ti-rt for am335x
  This metapackage will install linux-image-5.10-ti-rt for am335x in Debian.
@@ -84,8 +78,6 @@ Depends: ${misc:Depends}
 Recommends:
  libpruio-modules-5.10.168-ti-rt-r84
  , ti-sgx-jacinto6evm-modules-5.10.168-ti-rt-r84
- , rtw88-modprobe-conf
- , rtw88-modules-5.10.168-ti-rt-r84
  , bb-u-boot-am57xx-evm
 Description: BeagleBoard.org 5.10-ti-rt for am57xx
  This metapackage will install linux-image-5.10-ti-rt for am57xx in Debian.
@@ -106,8 +98,6 @@ Pre-Depends: linux-image-6.1.83-ti-r42
 Depends: ${misc:Depends}
 Recommends:
  libpruio-modules-6.1.83-ti-r42
- , rtw88-modprobe-conf
- , rtw88-modules-6.1.83-ti-r42
  , bb-u-boot-am335x-evm
 Description: BeagleBoard.org 6.1-ti for am335x
  This metapackage will install linux-image-6.1-ti for am335x in Debian.
@@ -119,8 +109,6 @@ Pre-Depends: linux-image-6.1.83-ti-r42
 Depends: ${misc:Depends}
 Recommends:
  libpruio-modules-6.1.83-ti-r42
- , rtw88-modprobe-conf
- , rtw88-modules-6.1.83-ti-r42
  , bb-u-boot-am57xx-evm
 Description: BeagleBoard.org 6.1-ti for am57xx
  This metapackage will install linux-image-6.1-ti for am57xx in Debian.
@@ -141,8 +129,6 @@ Pre-Depends: linux-image-6.1.83-ti-rt-r42
 Depends: ${misc:Depends}
 Recommends:
  libpruio-modules-6.1.83-ti-rt-r42
- , rtw88-modprobe-conf
- , rtw88-modules-6.1.83-ti-rt-r42
  , bb-u-boot-am335x-evm
 Description: BeagleBoard.org 6.1-ti-rt for am335x
  This metapackage will install linux-image-6.1-ti-rt for am335x in Debian.
@@ -154,8 +140,6 @@ Pre-Depends: linux-image-6.1.83-ti-rt-r42
 Depends: ${misc:Depends}
 Recommends:
  libpruio-modules-6.1.83-ti-rt-r42
- , rtw88-modprobe-conf
- , rtw88-modules-6.1.83-ti-rt-r42
  , bb-u-boot-am57xx-evm
 Description: BeagleBoard.org 6.1-ti-rt for am57xx
  This metapackage will install linux-image-6.1-ti-rt for am57xx in Debian.
@@ -249,11 +233,9 @@ Description: BeagleBoard.org Mainline
 Package: bbb.io-kernel-6.1-bone
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-image-6.1.193-bone58
+Pre-Depends: linux-image-6.1.194-bone59
 Depends: ${misc:Depends}
-Recommends: libpruio-modules-6.1.193-bone58
- , rtw88-modprobe-conf
- , rtw88-modules-6.1.193-bone58
+Recommends: libpruio-modules-6.1.194-bone59
 Description: BeagleBoard.org 6.1-bone for am335x (meta-package)
  This package depends on the latest Linux 6.1-bone kernel and modules
  for use on 32-bit am335x ARMv7 machines.
@@ -261,7 +243,7 @@ Description: BeagleBoard.org 6.1-bone for am335x (meta-package)
 Package: bbb.io-headers-6.1-bone
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-headers-6.1.193-bone58
+Pre-Depends: linux-headers-6.1.194-bone59
 Depends: ${misc:Depends}
 Description: Header files for BeagleBoard.org 6.1-bone am335x (meta-package)
  This package depends on the architecture-specific header files for the
@@ -270,11 +252,11 @@ Description: Header files for BeagleBoard.org 6.1-bone am335x (meta-package)
 Package: bbb.io-kernel-6.6-bone
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-image-6.6.163-bone58
+Pre-Depends: linux-image-6.6.164-bone59
 Depends: ${misc:Depends}
-Recommends: libpruio-modules-6.6.163-bone58
+Recommends: libpruio-modules-6.6.164-bone59
  , rtw88-modprobe-conf
- , rtw88-modules-6.6.163-bone58
+ , rtw88-modules-6.6.164-bone59
 Description: BeagleBoard.org 6.6-bone for am335x (meta-package)
  This package depends on the latest Linux 6.6-bone kernel and modules
  for use on 32-bit am335x ARMv7 machines.
@@ -282,7 +264,7 @@ Description: BeagleBoard.org 6.6-bone for am335x (meta-package)
 Package: bbb.io-headers-6.6-bone
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-headers-6.6.163-bone58
+Pre-Depends: linux-headers-6.6.164-bone59
 Depends: ${misc:Depends}
 Description: Header files for BeagleBoard.org 6.6-bone am335x (meta-package)
  This package depends on the architecture-specific header files for the
@@ -291,11 +273,9 @@ Description: Header files for BeagleBoard.org 6.6-bone am335x (meta-package)
 Package: bbb.io-kernel-6.1-bone-rt
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-image-6.1.193-bone-rt-r58
+Pre-Depends: linux-image-6.1.194-bone-rt-r59
 Depends: ${misc:Depends}
-Recommends: libpruio-modules-6.1.193-bone-rt-r58
- , rtw88-modprobe-conf
- , rtw88-modules-6.1.193-bone-rt-r58
+Recommends: libpruio-modules-6.1.194-bone-rt-r59
 Description: BeagleBoard.org 6.1-bone-rt for am335x (meta-package)
  This package depends on the latest Linux 6.1-bone-rt kernel and modules
  for use on 32-bit am335x ARMv7 machines.
@@ -303,7 +283,7 @@ Description: BeagleBoard.org 6.1-bone-rt for am335x (meta-package)
 Package: bbb.io-headers-6.1-bone-rt
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-headers-6.1.193-bone-rt-r58
+Pre-Depends: linux-headers-6.1.194-bone-rt-r59
 Depends: ${misc:Depends}
 Description: Header files for BeagleBoard.org 6.1-bone-rt am335x (meta-package)
  This package depends on the architecture-specific header files for the
@@ -312,11 +292,11 @@ Description: Header files for BeagleBoard.org 6.1-bone-rt am335x (meta-package)
 Package: bbb.io-kernel-6.6-bone-rt
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-image-6.6.163-bone-rt-r58
+Pre-Depends: linux-image-6.6.164-bone-rt-r59
 Depends: ${misc:Depends}
-Recommends: libpruio-modules-6.6.163-bone-rt-r58
+Recommends: libpruio-modules-6.6.164-bone-rt-r59
  , rtw88-modprobe-conf
- , rtw88-modules-6.6.163-bone-rt-r58
+ , rtw88-modules-6.6.164-bone-rt-r59
 Description: BeagleBoard.org 6.6-bone-rt for am335x (meta-package)
  This package depends on the latest Linux 6.6-bone-rt kernel and modules
  for use on 32-bit am335x ARMv7 machines.
@@ -324,7 +304,7 @@ Description: BeagleBoard.org 6.6-bone-rt for am335x (meta-package)
 Package: bbb.io-headers-6.6-bone-rt
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-headers-6.6.163-bone-rt-r58
+Pre-Depends: linux-headers-6.6.164-bone-rt-r59
 Depends: ${misc:Depends}
 Description: Header files for BeagleBoard.org 6.6-bone-rt am335x (meta-package)
  This package depends on the architecture-specific header files for the
@@ -335,9 +315,6 @@ Section: metapackages
 Architecture: armhf
 Pre-Depends: linux-image-6.1.157-armv7-x16
 Depends: ${misc:Depends}
-Recommends:
- rtw88-modprobe-conf
- , rtw88-modules-6.1.157-armv7-x16
 Description: BeagleBoard.org 6.1-armv7 for armv7
  This metapackage will install linux-image-6.1-armv7 for armv7 in Debian.
 
@@ -357,9 +334,6 @@ Section: metapackages
 Architecture: armhf
 Pre-Depends: linux-image-6.1.157-armv7-rt-x16
 Depends: ${misc:Depends}
-Recommends:
- rtw88-modprobe-conf
- , rtw88-modules-6.1.157-armv7-rt-x16
 Description: BeagleBoard.org 6.1-armv7-rt for armv7
  This metapackage will install linux-image-6.1-armv7-rt for armv7 in Debian.
 
@@ -379,9 +353,6 @@ Section: metapackages
 Architecture: armhf
 Pre-Depends: linux-image-6.1.157-armv7-lpae-x16
 Depends: ${misc:Depends}
-Recommends:
- rtw88-modprobe-conf
- , rtw88-modules-6.1.157-armv7-lpae-x16
 Description: BeagleBoard.org 6.1-armv7-lpae for armv7-lpae
  This metapackage will install linux-image-6.1-armv7-lpae for armv7-lpae in Debian.
 
@@ -410,11 +381,11 @@ Description: BeagleBoard.org 6.12-armv7-lpae for armv7-lpae
 Package: bbb.io-kernel-6.12-bone
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-image-6.12.119-bone76
+Pre-Depends: linux-image-6.12.121-bone77
 Depends: ${misc:Depends}
-Recommends: libpruio-modules-6.12.119-bone76
+Recommends: libpruio-modules-6.12.121-bone77
  , rtw88-modprobe-conf
- , rtw88-modules-6.12.119-bone76
+ , rtw88-modules-6.12.121-bone77
 Description: BeagleBoard.org 6.12-bone for am335x (meta-package)
  This package depends on the latest Linux 6.12-bone kernel and modules
  for use on 32-bit am335x ARMv7 machines.
@@ -422,7 +393,7 @@ Description: BeagleBoard.org 6.12-bone for am335x (meta-package)
 Package: bbb.io-headers-6.12-bone
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-headers-6.12.119-bone76
+Pre-Depends: linux-headers-6.12.121-bone77
 Depends: ${misc:Depends}
 Description: Header files for BeagleBoard.org 6.12-bone am335x (meta-package)
  This package depends on the architecture-specific header files for the
@@ -431,11 +402,11 @@ Description: Header files for BeagleBoard.org 6.12-bone am335x (meta-package)
 Package: bbb.io-kernel-6.12-bone-rt
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-image-6.12.119-bone-rt-r76
+Pre-Depends: linux-image-6.12.121-bone-rt-r77
 Depends: ${misc:Depends}
-Recommends: libpruio-modules-6.12.119-bone-rt-r76
+Recommends: libpruio-modules-6.12.121-bone-rt-r77
  , rtw88-modprobe-conf
- , rtw88-modules-6.12.119-bone-rt-r76
+ , rtw88-modules-6.12.121-bone-rt-r77
 Description: BeagleBoard.org 6.12-bone-rt for am335x (meta-package)
  This package depends on the latest Linux 6.12-bone-rt kernel and modules
  for use on 32-bit am335x ARMv7 machines.
@@ -443,7 +414,7 @@ Description: BeagleBoard.org 6.12-bone-rt for am335x (meta-package)
 Package: bbb.io-headers-6.12-bone-rt
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-headers-6.12.119-bone-rt-r76
+Pre-Depends: linux-headers-6.12.121-bone-rt-r77
 Depends: ${misc:Depends}
 Description: Header files for BeagleBoard.org 6.12-bone-rt am335x (meta-package)
  This package depends on the architecture-specific header files for the
@@ -452,11 +423,11 @@ Description: Header files for BeagleBoard.org 6.12-bone-rt am335x (meta-package)
 Package: bbb.io-kernel-6.18-bone
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-image-6.18.67-bone66
+Pre-Depends: linux-image-6.18.68-bone67
 Depends: ${misc:Depends}
-Recommends: libpruio-modules-6.18.67-bone66
+Recommends: libpruio-modules-6.18.68-bone67
  , rtw88-modprobe-conf
- , rtw88-modules-6.18.67-bone66
+ , rtw88-modules-6.18.68-bone67
 Description: BeagleBoard.org 6.18-bone for am335x (meta-package)
  This package depends on the latest Linux 6.18-bone kernel and modules
  for use on 32-bit am335x ARMv7 machines.
@@ -464,7 +435,7 @@ Description: BeagleBoard.org 6.18-bone for am335x (meta-package)
 Package: bbb.io-headers-6.18-bone
 Section: metapackages
 Architecture: armhf
-Pre-Depends: linux-headers-6.18.67-bone66
+Pre-Depends: linux-headers-6.18.68-bone67
 Depends: ${misc:Depends}
 Description: Header files for BeagleBoard.org 6.18-bone am335x (meta-package)
  This package depends on the architecture-specific header files for the

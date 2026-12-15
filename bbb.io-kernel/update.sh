@@ -211,7 +211,6 @@ do_ti_trixie () {
 	unset rtl8821cu
 	unset rtl8723du
 
-	rtw88="enabled"
 	msg="5.10-ti"    ; var="ti"    ; ver="LTS510X" ; current_kernel ; generate_kernel_ti
 	msg="5.10-ti-rt" ; var="ti-rt" ; ver="LTS510X" ; current_kernel ; generate_kernel_ti
 
@@ -220,6 +219,8 @@ do_ti_trixie () {
 
 	msg="6.1-ti"     ; var="ti"    ; ver="LTS61X"  ; current_kernel ; generate_kernel_ti
 	msg="6.1-ti-rt"  ; var="ti-rt" ; ver="LTS61X"  ; current_kernel ; generate_kernel_ti
+
+	rtw88="enabled"
 	msg="6.6-ti"     ; var="ti"    ; ver="LTS66X"  ; current_kernel ; generate_kernel_ti
 	msg="6.6-ti-rt"  ; var="ti-rt" ; ver="LTS66X"  ; current_kernel ; generate_kernel_ti
 	unset rtw88
@@ -229,54 +230,52 @@ do_bone_bookworm () {
 	msg="omap2plus" ; var="omap2plus" ; ver="STABLE" ; current_kernel ; generate_mainline_kernel
 	msg="multiv7"   ; var="multiv7"   ; ver="STABLE" ; current_kernel ; generate_mainline_kernel
 
-	rtw88="enabled"
 	#msg="5.15-bone" ; var="omap-psp" ; ver="LTS515X" ; current_kernel ; generate_kernel_mainline_bone
 	msg="6.1-bone"  ; var="omap-psp" ; ver="LTS61X"  ; current_kernel ; generate_kernel_mainline_bone
+	rtw88="enabled"
 	msg="6.6-bone"  ; var="omap-psp" ; ver="LTS66X"  ; current_kernel ; generate_kernel_mainline_bone
 	unset rtw88
 
-	rtw88="enabled"
 	#msg="5.15-bone-rt" ; var="bone-rt" ; ver="LTS515X" ; current_kernel ; generate_kernel_mainline_bone
 	msg="6.1-bone-rt"  ; var="bone-rt" ; ver="LTS61X"  ; current_kernel ; generate_kernel_mainline_bone
+	rtw88="enabled"
 	msg="6.6-bone-rt"  ; var="bone-rt" ; ver="LTS66X"  ; current_kernel ; generate_kernel_mainline_bone
 	unset rtw88
 
-	rtw88="enabled"
 	#msg="5.15-armv7" ; var="armv7" ; ver="LTS515X" ; current_kernel ; generate_kernel_mainline_armv7
 	msg="6.1-armv7"  ; var="armv7" ; ver="LTS61X"  ; current_kernel ; generate_kernel_mainline_armv7
+	rtw88="enabled"
 	msg="6.6-armv7"  ; var="armv7" ; ver="LTS66X"  ; current_kernel ; generate_kernel_mainline_armv7
 	unset rtw88
 
-	rtw88="enabled"
 	#msg="5.15-armv7-rt" ; var="armv7-rt" ; ver="LTS515X" ; current_kernel ; generate_kernel_mainline_armv7
 	msg="6.1-armv7-rt"  ; var="armv7-rt" ; ver="LTS61X"  ; current_kernel ; generate_kernel_mainline_armv7
+	rtw88="enabled"
 	msg="6.6-armv7-rt"  ; var="armv7-rt" ; ver="LTS66X"  ; current_kernel ; generate_kernel_mainline_armv7
 	unset rtw88
 
-	rtw88="enabled"
 	#msg="5.15-armv7-lpae" ; var="armv7-lpae" ; ver="LTS515X" ; current_kernel ; generate_kernel_mainline_armv7_lpae
 	msg="6.1-armv7-lpae"  ; var="armv7-lpae" ; ver="LTS61X"  ; current_kernel ; generate_kernel_mainline_armv7_lpae
+	rtw88="enabled"
 	msg="6.6-armv7-lpae"  ; var="armv7-lpae" ; ver="LTS66X"  ; current_kernel ; generate_kernel_mainline_armv7_lpae
 	msg="6.12-armv7-lpae" ; var="armv7-lpae" ; ver="LTS612X" ; current_kernel ; generate_kernel_mainline_armv7_lpae
 	unset rtw88
 }
 
 do_some_lts () {
-	rtw88="enabled"
 	msg="6.1-bone"  ; var="omap-psp" ; ver="LTS61X"  ; current_kernel ; generate_kernel_mainline_bone
-	msg="6.6-bone"  ; var="omap-psp" ; ver="LTS66X"  ; current_kernel ; generate_kernel_mainline_bone
-
 	msg="6.1-bone-rt"  ; var="bone-rt" ; ver="LTS61X"  ; current_kernel ; generate_kernel_mainline_bone
-	msg="6.6-bone-rt"  ; var="bone-rt" ; ver="LTS66X"  ; current_kernel ; generate_kernel_mainline_bone
-
 	msg="6.1-armv7"  ; var="armv7" ; ver="LTS61X"  ; current_kernel ; generate_kernel_mainline_armv7
-	msg="6.6-armv7"  ; var="armv7" ; ver="LTS66X"  ; current_kernel ; generate_kernel_mainline_armv7
-
 	msg="6.1-armv7-rt"  ; var="armv7-rt" ; ver="LTS61X"  ; current_kernel ; generate_kernel_mainline_armv7
-	msg="6.6-armv7-rt"  ; var="armv7-rt" ; ver="LTS66X"  ; current_kernel ; generate_kernel_mainline_armv7
-
 	msg="6.1-armv7-lpae"  ; var="armv7-lpae" ; ver="LTS61X"  ; current_kernel ; generate_kernel_mainline_armv7_lpae
+
+	rtw88="enabled"
+	msg="6.6-bone"  ; var="omap-psp" ; ver="LTS66X"  ; current_kernel ; generate_kernel_mainline_bone
+	msg="6.6-bone-rt"  ; var="bone-rt" ; ver="LTS66X"  ; current_kernel ; generate_kernel_mainline_bone
+	msg="6.6-armv7"  ; var="armv7" ; ver="LTS66X"  ; current_kernel ; generate_kernel_mainline_armv7
+	msg="6.6-armv7-rt"  ; var="armv7-rt" ; ver="LTS66X"  ; current_kernel ; generate_kernel_mainline_armv7
 	msg="6.6-armv7-lpae"  ; var="armv7-lpae" ; ver="LTS66X"  ; current_kernel ; generate_kernel_mainline_armv7_lpae
+
 	msg="6.12-armv7-lpae" ; var="armv7-lpae" ; ver="LTS612X" ; current_kernel ; generate_kernel_mainline_armv7_lpae
 	unset rtw88
 }
