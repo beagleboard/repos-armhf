@@ -1,7 +1,7 @@
-bbb.io-kernel (1.20261219.0-0~bookworm+20261219) bookworm; urgency=low
+bbb.io-kernel (1.20261222.0-0~bookworm+20261222) bookworm; urgency=low
 
   * Kernel Updates
-  * linux-image-6.18.69-bone68
+  * linux-image-6.18.70-bone69
 
- -- Robert Nelson <robertcnelson@gmail.com>  Sat, 19 Dec 2026 19:14:18 -0600
+ -- Robert Nelson <robertcnelson@gmail.com>  Tue, 22 Dec 2026 11:56:28 -0600
 
